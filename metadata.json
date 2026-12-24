@@ -1,0 +1,6 @@
+{
+  "name": "PAINTBALL WARS",
+  "description": "Photorealistic 3D local multiplayer woodland paintball game with vertical split-screen, physical paintball projectiles, gamepad and keyboard/mouse controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
